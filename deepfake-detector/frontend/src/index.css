@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small usability touches */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(
+      1000px circle at 20% 10%,
+      rgba(99, 102, 241, 0.25),
+      transparent 50%
+    ),
+    radial-gradient(
+      1000px circle at 80% 30%,
+      rgba(168, 85, 247, 0.22),
+      transparent 55%
+    ),
+    #070814;
+  color: #e5e7eb;
+}
+
